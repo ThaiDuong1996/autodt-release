@@ -1,17 +1,14 @@
 {
-  "version": "1.0.90",
-  "released": "2026-11-16",
-  "url": "https://raw.githubusercontent.com/ThaiDuong1996/autodt-release/tai/AutoDT_v1.0.90.exe",
+  "version": "1.0.95",
+  "released": "2026-11-26",
+  "url": "https://raw.githubusercontent.com/ThaiDuong1996/autodt-release/tai/AutoDT_v1.0.95.exe",
   "urls_du_phong": [
-    "https://github.com/ThaiDuong1996/autodt-release/releases/download/v1.0.90/AutoDT_v1.0.90.exe"
+    "https://github.com/ThaiDuong1996/autodt-release/releases/download/v1.0.95/AutoDT_v1.0.95.exe"
   ],
-  "sha256": "771dc69cc9103e1ab0a51e5dbd5307cafee966d30b27ee8dcb295749ed2c9650",
-  "size": 46550016,
+  "sha256": "7e4262ceb32402991c811d175edf085b56af7ff1ed966a15503c98780269a9c9",
+  "size": 46729216,
   "notes": [
-    "Nhặt đồ: đổi ô Nhặt đồ, Nhặt tiền, Nhặt vật phẩm hay \"Không nhặt vật phẩm sự kiện\" lúc nhân vật đang chạy tới nhặt thì nhân vật thôi ngay, không chạy tới nhặt nốt theo cài đặt cũ nữa.",
-    "Nhặt đồ: tích \"Không nhặt Địa đồ chí, mảnh Sơn Hà Xã Tắc\" thì lúc đánh quái cũng không tự nhặt hai món này quanh chân, trừ khi đang làm đúng nhiệm vụ Dã Tẩu cần chúng.",
-    "Full exp: tích \"Full exp cộng dồn trong ngày thì làm Dã Tẩu và Vận tiêu\" thì đầy exp là làm cả Vận tiêu dù ô Vận tiêu đang tắt. Trước đây chỉ làm Dã Tẩu, Vận tiêu bị bỏ qua.",
-    "Tổ đội: đầy exp chuyển từ Luyện cấp sang Dã Tẩu thì dùng đúng cài đặt tổ đội của thẻ Dã Tẩu. Trước đây vẫn giữ cài đặt của thẻ Luyện cấp (ví dụ chỉ nhận người trong danh sách) nên bỏ hết lời mời ở bãi Dã Tẩu và chạy bãi lung tung."
+    "Sửa một số lỗi vặt."
   ],
   "mandatory": false
 }
